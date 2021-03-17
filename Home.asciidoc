@@ -1,0 +1,24 @@
+# NIST 800-53 Appendix F 
+
+
+## Families: 
+ 
+
+. Access Control
+. Awareness and Training 
+. Audit and Accountability
+. Security Assessment and Authorization 
+. Configuration Management 
+. Contingency Planning 
+. Identification and Authentication 
+. Incident Response 
+. Maintenance 
+. Media Protection 
+. Physical and Environmental Protection 
+. Planning 
+. Personnel Security (ps)
+. Risk Assessment (ra)
+. System and Services Acquisition (sa)
+. Systems and Communications Protection (sc)
+. Systems and Information Integrity (si)
+. Program Management (pm) 
