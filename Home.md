@@ -35,6 +35,7 @@ AC-25: Reference Monitor <br>
 </details> 
 
 <details>
+
 <summary> Awareness and Training </summary>
 <br>
 AT-1: Security Awareness And Training Policy and Procedures
@@ -43,6 +44,7 @@ AT-3: Role-Based Security Training
 AT-4: Security Training Records
 AT-5: Contacts With Security Groups And Associations 
 </details>
+
 . Audit and Accountability
 . Security Assessment and Authorization 
 . Configuration Management 
