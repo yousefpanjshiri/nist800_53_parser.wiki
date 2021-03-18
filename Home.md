@@ -34,8 +34,15 @@ AC-24: Access Control Decisions <br>
 AC-25: Reference Monitor <br>
 </details> 
 
-
-. Awareness and Training 
+<details>
+<summary> Awareness and Training </summary>
+<br>
+AT-1: Security Awareness And Training Policy and Procedures
+AT-2: Security Awareness Training 
+AT-3: Role-Based Security Training 
+AT-4: Security Training Records
+AT-5: Contacts With Security Groups And Associations 
+</details>
 . Audit and Accountability
 . Security Assessment and Authorization 
 . Configuration Management 
