@@ -5,7 +5,7 @@
  
 <details>
 
-<summary>Access Control (AC)</summary>
+<summary>Access Control</summary>
 <br>
 AC-1: Access Control Policy and Procedures<br> 
 AC-2: Account Management<br> 
@@ -36,7 +36,7 @@ AC-25: Reference Monitor <br>
 
 <details>
 
-<summary> Awareness and Training (AT)</summary>
+<summary> Awareness and Training </summary>
 <br>
 AT-1: Security Awareness And Training Policy and Procedures<br>
 AT-2: Security Awareness Training <br>
@@ -47,7 +47,7 @@ AT-5: Contacts With Security Groups And Associations <br>
 
 <details>
 
-<summary> Audit and Accountability (AU)</summary>
+<summary> Audit and Accountability </summary>
 <br>
 AU-1: Audit and Accountability Policy And Procedures<br>
 AU-2: Audit Events<br>
@@ -69,7 +69,7 @@ AU-16: Cross-Organizational Auditing<br>
 
 <details>
 
-<summary> Security Assessment and Authorization (CA)</summary>
+<summary> Security Assessment and Authorization </summary>
 <br>
 CA-1: Security Assessment And Authorization Policy And Procedures<br>
 CA-2: Security Assessments<br>
@@ -83,7 +83,7 @@ CA-9 : Information System Backup<br>
 </details>
 
 <details>
-<summary>Configuration Management (CM)</summary>
+<summary>Configuration Management</summary>
 <br>
 CM-1 Configuration Management Policy and Procedures<br>
 CM-2 Baseline Configuration<br>
@@ -100,7 +100,7 @@ CM-11 User-Installed Software<br>
 </details>
 
 <details>
-<summary> Contingency Planning (CP)</summary>
+<summary> Contingency Planning </summary>
 <br>
 CP-1 Contingency Planning Policy and Procedures<br>
 CP-2 Contingency Plan<br>
@@ -118,7 +118,7 @@ CP-13 Alternative Security Mechanisms<br>
 </details>
 
 <details>
-<summary>Identification and Authentication (IA)</summary>
+<summary>Identification and Authentication</summary>
 <br>
 IA-1 Identification and Authentication Policy and Procedures
 IA-2 Identification and Authentication (Organizational Users)
@@ -134,7 +134,7 @@ IA-11 Re-authentication
 </details>
 
 <details>
-<summary>Incident Response (IR)</summary>
+<summary>Incident Response</summary>
 <br>
 IR-1 Incident Response Policy and Procedures<br>
 IR-2 Incident Response Training<br>
@@ -149,7 +149,7 @@ IR-10 Integrated Information Security Analysis<br>
 </details>
 
 <details>
-<summary>Maintenance (MA)</summary>
+<summary>Maintenance</summary>
 <br>
 MA-1 System Maintenance Policy and Procedures<br>
 MA-2 Controlled Maintenance<br>
@@ -159,15 +159,44 @@ MA-5 Maintenance Personnel<br>
 MA-6 Timely Maintenance<br>
 </details>
 
-. Physical and Environmental Protection 
-. Planning 
-. Personnel Security (ps)
-. Risk Assessment (ra)
-. System and Services Acquisition (sa)
-. Systems and Communications Protection (sc)
-. Systems and Information Integrity (si)
-. Program Management (pm) 
+<details>
+<summary>Physical and Environmental Protection </summary>
+<br>
+</details>
 
+<details>
+<summary>Planning </summary>
+<br>
+</details>
+
+<details>
+<summary>Personnel Security (ps)</summary>
+<br>
+</details>
+
+<details>
+<summary>Risk Assessment (ra)</summary>
+<br>
+</details>
+
+<details>
+<summary>System and Services Acquisition (sa)</summary>
+</details>
+
+<details>
+<summary>Systems and Communications Protection (sc)</summary>
+<br>
+</details>
+
+<details>
+<summary>Systems and Information Integrity (si)</summary>
+<br>
+</details>
+
+<details>
+<summary>Program Management (pm) </summary>
+<br>
+</details>
 
 <details>
 <summary>How do I dropdown?</summary>
