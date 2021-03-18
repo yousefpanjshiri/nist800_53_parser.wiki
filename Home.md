@@ -38,11 +38,11 @@ AC-25: Reference Monitor <br>
 
 <summary> Awareness and Training </summary>
 <br>
-AT-1: Security Awareness And Training Policy and Procedures
-AT-2: Security Awareness Training 
-AT-3: Role-Based Security Training 
-AT-4: Security Training Records
-AT-5: Contacts With Security Groups And Associations 
+AT-1: Security Awareness And Training Policy and Procedures<br>
+AT-2: Security Awareness Training <br>
+AT-3: Role-Based Security Training <br>
+AT-4: Security Training Records <br>
+AT-5: Contacts With Security Groups And Associations <br>
 </details>
 
 . Audit and Accountability
