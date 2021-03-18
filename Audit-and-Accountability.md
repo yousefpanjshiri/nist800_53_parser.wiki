@@ -1,3 +1,4 @@
+<details>
 <summary> Audit and Accountability </summary>
 <br>
 AU-1: Audit and Accountability Policy And Procedures<br>
