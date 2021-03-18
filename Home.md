@@ -1,14 +1,9 @@
 # NIST 800-53 Appendix F 
-`<div class="topnav">
+`<div class="topnav-centered">
   <a class="active" href="#home">Home</a>
   <a href="#about">About</a>
   <a href="#contact">Contact</a>
-  <div class="search-container">
-    <form action="/">
-      <input type="text" placeholder="Search.." name="search">
-      <button type="submit"><i class="fa fa-search"></i></button>
-    </form>
-  </div>
+  <input type="text" placeholder="Search..">
 </div>'
 
 
