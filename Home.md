@@ -162,6 +162,27 @@ MA-6 Timely Maintenance<br>
 <details>
 <summary>Physical and Environmental Protection </summary>
 <br>
+PE-1 Physical and Environmental Protection Policy and Procedures
+PE-2 Physical Access Authorizations
+PE-3 Physical Access Control 
+PE-4 Access Control for Transmission Medium 
+PE-5 Access Control for Output Devices 
+PE-6 Monitoring Physical Access
+PE-7 Withdrawn --- --- --- ---
+PE-8 Visitor Access Records 
+PE-9 Power Equipment and Cabling 
+PE-10 Emergency Shutoff 
+PE-11 Emergency Power 
+PE-12 Emergency Lighting 
+PE-13 Fire Protection 
+PE-14 Temperature and Humidity Controls
+PE-15 Water Damage Protection
+PE-16 Delivery and Removal 
+PE-17 Alternate Work Site 
+PE-18 Location of Information System Components 
+PE-19 Information Leakage 
+PE-20 Asset Monitoring and Tracking
+
 </details>
 
 <details>
@@ -196,10 +217,4 @@ MA-6 Timely Maintenance<br>
 <details>
 <summary>Program Management (pm) </summary>
 <br>
-</details>
-
-<details>
-<summary>How do I dropdown?</summary>
-<br>
-This is how you dropdown.
 </details>
