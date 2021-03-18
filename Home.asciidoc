@@ -41,7 +41,12 @@ AC-25: Reference Monitor
 . Identification and Authentication 
 . Incident Response 
 . Maintenance 
-. Media Protection 
+
+<details open>
+<summary> Media Protection </summary>
+<br>
+ChickenWing
+</details>
 . Physical and Environmental Protection 
 . Planning 
 . Personnel Security (ps)
