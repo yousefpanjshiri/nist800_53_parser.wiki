@@ -120,17 +120,17 @@ CP-13 Alternative Security Mechanisms<br>
 <details>
 <summary>Identification and Authentication</summary>
 <br>
-IA-1 Identification and Authentication Policy and Procedures
-IA-2 Identification and Authentication (Organizational Users)
-IA-3 Device Identification and Authentication P1 Not Selected IA-3 IA-3
-IA-4 Identifier Management 
-IA-5 Authenticator Management 
-IA-6 Authenticator Feedback 
-IA-7 Cryptographic Module Authentication 
-IA-8 Identification and Authentication (NonOrganizational Users)
-IA-9 Service Identification and Authentication 
-IA-10 Adaptive Identification and Authentication 
-IA-11 Re-authentication 
+IA-1 Identification and Authentication Policy and Procedures <br>
+IA-2 Identification and Authentication (Organizational Users)<br>
+IA-3 Device Identification and Authentication P1 Not Selected IA-3 IA-3<br>
+IA-4 Identifier Management <br>
+IA-5 Authenticator Management <br>
+IA-6 Authenticator Feedback <br>
+IA-7 Cryptographic Module Authentication <br>
+IA-8 Identification and Authentication (NonOrganizational Users)<br>
+IA-9 Service Identification and Authentication <br>
+IA-10 Adaptive Identification and Authentication <br>
+IA-11 Re-authentication <br>
 </details>
 
 <details>
@@ -162,56 +162,168 @@ MA-6 Timely Maintenance<br>
 <details>
 <summary>Physical and Environmental Protection </summary>
 <br>
-PE-1 Physical and Environmental Protection Policy and Procedures
-PE-2 Physical Access Authorizations
-PE-3 Physical Access Control 
-PE-4 Access Control for Transmission Medium 
-PE-5 Access Control for Output Devices 
-PE-6 Monitoring Physical Access
-PE-7 Withdrawn --- --- --- ---
-PE-8 Visitor Access Records 
-PE-9 Power Equipment and Cabling 
-PE-10 Emergency Shutoff 
-PE-11 Emergency Power 
-PE-12 Emergency Lighting 
-PE-13 Fire Protection 
-PE-14 Temperature and Humidity Controls
-PE-15 Water Damage Protection
-PE-16 Delivery and Removal 
-PE-17 Alternate Work Site 
-PE-18 Location of Information System Components 
-PE-19 Information Leakage 
-PE-20 Asset Monitoring and Tracking
+PE-1 Physical and Environmental Protection Policy and Procedures <br>
+PE-2 Physical Access Authorizations<br>
+PE-3 Physical Access Control <br>
+PE-4 Access Control for Transmission Medium <br>
+PE-5 Access Control for Output Devices <br>
+PE-6 Monitoring Physical Access<br>
+PE-7 Withdrawn --- --- --- ---<br>
+PE-8 Visitor Access Records <br>
+PE-9 Power Equipment and Cabling <br>
+PE-10 Emergency Shutoff <br>
+PE-11 Emergency Power <br>
+PE-12 Emergency Lighting <br>
+PE-13 Fire Protection <br>
+PE-14 Temperature and Humidity Controls<br>
+PE-15 Water Damage Protection<br>
+PE-16 Delivery and Removal <br>
+PE-17 Alternate Work Site <br>
+PE-18 Location of Information System Components<br> 
+PE-19 Information Leakage <br>
+PE-20 Asset Monitoring and Tracking<br>
 
 </details>
 
 <details>
 <summary>Planning </summary>
 <br>
+PL-1 Security Planning Policy and Procedures <br>
+PL-2 System Security Plan<br>
+PL-3 Withdrawn --- --- --- ---<br>
+PL-4 Rules of Behavior <br>
+PL-5 Withdrawn --- --- --- ---<br>
+PL-6 Withdrawn --- --- --- ---<br>
+PL-7 Security Concept of Operations <br>
+PL-8 Information Security Architecture <br>
+PL-9 Central Management<br>
+
 </details>
 
 <details>
 <summary>Personnel Security (ps)</summary>
 <br>
+PS-1 Personnel Security Policy and Procedures <br>
+PS-2 Position Risk Designation <br>
+PS-3 Personnel Screening <br>
+PS-4 Personnel Termination <br>
+PS-5 Personnel Transfer <br>
+PS-6 Access Agreements <br>
+PS-7 Third-Party Personnel Security<br>
+Ps-8 Personnel Sanctions<br>
+
 </details>
 
 <details>
 <summary>Risk Assessment (ra)</summary>
 <br>
+RA-1 Risk Assessment Policy and Procedures <br>
+RA-2 Security Categorization <br>
+RA-3 Risk Assessment <br>
+RA-4 Withdrawn --- --- --- ---<br>
+RA-5 Vulnerability Scanning <br>
+RA-6 Technical Surveillance Countermeasures Survey<br>
 </details>
 
 <details>
 <summary>System and Services Acquisition (sa)</summary>
+<br>
+SA-1 System and Services Acquisition Policy and Procedures<br>
+SA-2 Allocation of Resources <br>
+SA-3 System Development Life Cycle <br>
+SA-4 Acquisition Process <br>
+SA-5 Information System Documentation <br>
+SA-6 Withdrawn --- --- --- ---<br>
+SA-7 Withdrawn --- --- --- ---<br>
+SA-8 Security Engineering Principles <br>
+SA-9 External Information System Services <br>
+SA-10 Developer Configuration Management <br>
+SA-11 Developer Security Testing and Evaluation <br>
+SA-12 Supply Chain Protection <br>
+SA-13 Trustworthiness <br>
+SA-14 Criticality Analysis <br>
+SA-15 Development Process, Standards, and Tools<br>
+SA-16 Developer-Provided Training <br>
+SA-17 Developer Security Architecture and Design <br>
+SA-18 Tamper Resistance and Detection <br>
+SA-19 Component Authenticity <br>
+SA-20 Customized Development of Critical Components<br>
+SA-21 Developer Screening <br>
+SA-22 Unsupported System Components<br>
+
 </details>
 
 <details>
 <summary>Systems and Communications Protection (sc)</summary>
 <br>
+SC-1 System and Communications Protection Policy and Procedures<br>
+SC-2 Application Partitioning<br>
+SC-3 Security Function Isolation <br>
+SC-4 Information in Shared Resources <br>
+SC-5 Denial of Service Protection <br>
+SC-6 Resource Availability <br>
+SC-7 Boundary Protection <br>
+SC-8 Transmission Confidentiality and Integrity <br>
+SC-9 Withdrawn <br>
+SC-10 Network Disconnect <br>
+SC-11 Trusted Path <br>
+SC-12 Cryptographic Key Establishment and Management <br>
+SC-13 Cryptographic Protection <br>
+SC-14 Withdrawn <br>
+SC-15 Collaborative Computing Devices <br>
+SC-16 Transmission of Security Attributes <br>
+SC-17 Public Key Infrastructure Certificates <br>
+SC-18 Mobile Code <br>
+SC-19 Voice Over Internet Protocol <br>
+SC-20 Secure Name /Address Resolution Service (Authoritative Source)<br>
+SC-21 Secure Name /Address Resolution Service (Recursive or Caching Resolver)<br>
+SC-22 Architecture and Provisioning for Name/Address Resolution Service<br>
+SC-23 Session Authenticity<br>
+SC-24 Fail in Known State <br>
+SC-25 Thin Nodes<br>
+SC-26 Honeypots <br>
+SC-27 Platform-Independent Applications <br>
+SC-28 Protection of Information at Rest<br>
+SC-29 Heterogeneity <br>
+SC-30 Concealment and Misdirection <br>
+SC-31 Covert Channel Analysis <br>
+SC-32 Information System Partitioning <br>
+SC-33 Withdrawn --- --- --- ---<br>
+SC-34 Non-Modifiable Executable Programs <br>
+SC-35 Honeyclients <br>
+SC-36 Distributed Processing and Storage <br>
+SC-37 Out-of-Band Channels <br>
+SC-38 Operations Security <br>
+SC-39 Process Isolation<br>
+SC-40 Wireless Link Protection <br>
+SC-41 Port and I/O Device Access <br>
+SC-42 Sensor Capability and Data <br>
+SC-43 Usage Restrictions <br>
+SC-44 Detonation Chambers<br>
+
 </details>
 
 <details>
 <summary>Systems and Information Integrity (si)</summary>
 <br>
+SI-1: System and Information Integrity Policy and Procedures<br>
+SI-2: Flaw Remediation<br>
+SI-3: Malicious Code Protection<br>
+SI-4: Information System Monitoring<br>
+SI-5: Security Alerts, Advisories, and Directives<br>
+SI-6: Security Function Verification<br>
+SI-7: Software, Firmware, and Information Integrity<br>
+SI-8: Spam Protection<br>
+SI-9: Withdrawn<br>
+SI-10: Information Input Validation<br>
+SI-11:  Error Handling<br>
+SI-12: Information Handling and Retention<br>
+SI-13: Predictable Failure Prevention<br>
+SI-14: Non-Persistence<br>
+SI-15: Information Output Filtering<br>
+SI-16: Memory Protection<br>
+SI-17: Fail-Safe Procedures   <br>
+
 </details>
 
 <details>
