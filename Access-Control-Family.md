@@ -7,7 +7,9 @@
   <a href="#works"> How this works </a>
   <input type="text" placeholder="Search..">
 </div>
+
 # Access Control Families Page
+
 <details> 
 <summary>AC-1: Access Control Policy and Procedures</summary>
 <br>
