@@ -1,8 +1,11 @@
 # NIST 800-53 Appendix F 
 `<div class="topnav-centered">
   <a class="active" href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#contact">Contact</a>
+  <a href="#links">Links</a>
+  <a href="#nist_Community">NIST Community</a>
+  <a href="#families"> Families</a>
+  <a href="#about"> About Appendix F</a>
+  <a href="#works"> How this works </a>
   <input type="text" placeholder="Search..">
 </div>'
 
