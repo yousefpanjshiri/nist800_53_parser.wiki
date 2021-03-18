@@ -45,9 +45,44 @@ AT-4: Security Training Records <br>
 AT-5: Contacts With Security Groups And Associations <br>
 </details>
 
-. Audit and Accountability
-. Security Assessment and Authorization 
-. Configuration Management 
+<details>
+
+<summary> Audit and Accountability </summary>
+<br>
+AU-1: Audit and Accountability Policy And Procedures<br>
+AU-2: Audit Events<br>
+AU-3: Content Of Audit Records<br>
+AU-4: Audit Storage Capacity<br>
+AU-5: Response To Audit Processing Failures<br>
+AU-6: Audit Review, Analysis, And Reporting<br>
+AU-7: Audit Reduction And Report Generation<br>
+AU-8: Time Stamps<br>
+AU-9: Protection Of Audit Information<br>
+AU-10: Non-Repudiation<br> 
+AU-11: Audit Record Retention<br> 
+AU-12: Audit Generation<br>
+AU-13: Monitoring For Information Disclosure<br> 
+AU-14: Session Audit<br>
+AU-15: Alternate Audit Capability<br>
+AU-16: Cross-Organizational Auditing<br>
+</details>
+
+<details>
+
+<summary> Security Assessment and Authorization </summary>
+<br>
+CA-1: Security Assessment And Authorization Policy And Procedures<br>
+CA-2: Security Assessments<br>
+CA-3: System Interconnections<br>
+CA-4: Security Certification<br>
+CA-5: Plan Of Action And Milestones<br> 
+CA-6: Security Authorization<br>
+CA-7: Continuous Monitoring<br> 
+CA-8: Penetration Testing<br> 
+CA-9 : Information System Backup<br> 
+</details>
+
+<onfiguration Management 
 . Contingency Planning 
 . Identification and Authentication 
 . Incident Response 
