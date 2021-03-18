@@ -3,35 +3,37 @@
 
 ## Families: 
  
+<details>
 
-. Access Control 
-----
-AC-1: Access Control Policy and Procedures
-AC-2: Account Management
-AC-3: Access Enforcement 
-AC-4: Information Flow Enforcement
-AC-5: Separation of Duties
-AC-6: Least Privilege
-AC-7: Unsuccessful Login Attempts 
-AC-8: System Use Notification 
-AC-9: Previous Logon (Access) Notification
-AC-10: Concurrent Session Control
-AC-11: Session Lock
-AC-12: Session Termination 
-AC-13: Supervision and Review - Access Control
-AC-14: Permitted Actions Without Identification Or Authentication
-AC-15: Automated Marking 
-AC-16: Security Attributes
-AC-17: Remote Access
-AC-18: Wireless Access
-AC-19: Access Control For Mobile Devices
-AC-20: Use of External Information Systems 
-AC-21: Information Sharing 
-AC-22: Publicly Accessible Content
-AC-23: Data Mining Protection 
-AC-24: Access Control Decisions 
-AC-25: Reference Monitor
-----
+<summary>Access Control</summary>
+<br>
+AC-1: Access Control Policy and Procedures<br> 
+AC-2: Account Management<br> 
+AC-3: Access Enforcement <br> 
+AC-4: Information Flow Enforcement <br>  
+AC-5: Separation of Duties <br> 
+AC-6: Least Privilege <br> 
+AC-7: Unsuccessful Login Attempts <br> 
+AC-8: System Use Notification <br> 
+AC-9: Previous Logon (Access) Notification <br> 
+AC-10: Concurrent Session Control <br> 
+AC-11: Session Lock <br> 
+AC-12: Session Termination <br> 
+AC-13: Supervision and Review - Access Control <br> 
+AC-14: Permitted Actions Without Identification Or Authentication <br> 
+AC-15: Automated Marking <br> 
+AC-16: Security Attributes <br> 
+AC-17: Remote Access <br> 
+AC-18: Wireless Access <br> 
+AC-19: Access Control For Mobile Devices <br> 
+AC-20: Use of External Information Systems <br> 
+AC-21: Information Sharing <br>  
+AC-22: Publicly Accessible Content 
+AC-23: Data Mining Protection <br> 
+AC-24: Access Control Decisions <br> 
+AC-25: Reference Monitor <br>
+</details> 
+
 
 . Awareness and Training 
 . Audit and Accountability
