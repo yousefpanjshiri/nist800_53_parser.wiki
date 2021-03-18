@@ -41,12 +41,6 @@ AC-25: Reference Monitor
 . Identification and Authentication 
 . Incident Response 
 . Maintenance 
-
-<details open>
-<summary> Media Protection </summary>
-<br>
-ChickenWing
-</details>
 . Physical and Environmental Protection 
 . Planning 
 . Personnel Security (ps)
@@ -55,3 +49,10 @@ ChickenWing
 . Systems and Communications Protection (sc)
 . Systems and Information Integrity (si)
 . Program Management (pm) 
+
+
+<details>
+<summary>How do I dropdown?</summary>
+<br>
+This is how you dropdown.
+</details>
