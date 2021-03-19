@@ -8,7 +8,8 @@
   <input type="text" placeholder="Search..">
 </div>
 
-Systems and Communications Protection
+### Systems and Communications Protection
+
 SC-1 System and Communications Protection Policy and Procedures<br>
 SC-2 Application Partitioning<br>
 SC-3 Security Function Isolation <br>
