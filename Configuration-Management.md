@@ -8,7 +8,7 @@
   <input type="text" placeholder="Search..">
 </div>
 
-Configuration Management
+### Configuration Management
 
 CM-1 Configuration Management Policy and Procedures<br>
 CM-2 Baseline Configuration<br>
