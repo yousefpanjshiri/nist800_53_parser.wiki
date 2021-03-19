@@ -1,6 +1,6 @@
 # NIST 800-53 Appendix F 
 <div class="topnav">
-  <a class="active" href="#home">Home</a>
+  <a class="active" href="https://github.com/yousefpanjshiri/nist800_53_parser/wiki/Home-Page">Home</a>
   <a href="#works"> How this works </a>
   <a href="#links">Links</a>
   <a href="#families"> Families</a>
