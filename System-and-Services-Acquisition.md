@@ -1,6 +1,15 @@
-<details>
-<summary>System and Services Acquisition (sa)</summary>
-<br>
+<div class="topnav">
+  <a class="active" href="https://github.com/yousefpanjshiri/nist800_53_parser/wiki/Home-Page">Home</a>
+  <a href="#links">Links</a>
+  <a href="#nist_Community">NIST Community</a>
+  <a href="#families"> Families</a>
+  <a href="#about"> About Appendix F</a>
+  <a href="#works"> How this works </a>
+  <input type="text" placeholder="Search..">
+</div>
+
+### System and Services Acquisition 
+
 SA-1 System and Services Acquisition Policy and Procedures<br>
 SA-2 Allocation of Resources <br>
 SA-3 System Development Life Cycle <br>
@@ -23,5 +32,3 @@ SA-19 Component Authenticity <br>
 SA-20 Customized Development of Critical Components<br>
 SA-21 Developer Screening <br>
 SA-22 Unsupported System Components<br>
-
-</details>
