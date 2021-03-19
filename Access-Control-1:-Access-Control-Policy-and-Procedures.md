@@ -24,7 +24,7 @@ b. Reviews and updates the current:<br>
 > 2. Access control procedures [Assignment: organization-defined frequency].<br>
 
 <br>
-Supplemental Guidance: This control addresses the establishment of policy and procedures for the
+**Supplemental Guidance:** This control addresses the establishment of policy and procedures for the
 effective implementation of selected security controls and control enhancements in the AC family.
 Policy and procedures reflect applicable federal laws, Executive Orders, directives, regulations,
 policies, standards, and guidance. Security program policies and procedures at the organization
