@@ -11,7 +11,7 @@
 
 ## Families: 
 
-[Access Control-AC](https://github.com/yousefpanjshiri/nist800_53_parser/wiki/Access-Control-Family)
+[Access Control-AC](https://github.com/yousefpanjshiri/nist800_53_parser/wiki/Access-Control)
 [Awareness and Training-AT](https://github.com/yousefpanjshiri/nist800_53_parser/wiki/Awareness-and-Training)
 [Audit and Accountability-AU](https://github.com/yousefpanjshiri/nist800_53_parser/wiki/Audit-and-Accountability)
 [Security Assessment and Authorization-SA](https://github.com/yousefpanjshiri/nist800_53_parser/wiki/Security-Assessment-and-Authorization)
